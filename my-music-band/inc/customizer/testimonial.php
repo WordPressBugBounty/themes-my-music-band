@@ -152,7 +152,7 @@ endif;
 if ( ! function_exists( 'my_music_band_is_ect_testimonial_inactive' ) ) :
     /**
     *
-    * @since My Music Band 0.1
+    * @since My Music Band 1.0
     */
     function my_music_band_is_ect_testimonial_inactive( $control ) {
         return ! ( class_exists( 'Essential_Content_Jetpack_Testimonial' ) || class_exists( 'Essential_Content_Pro_Jetpack_Testimonial' ) );
@@ -162,7 +162,7 @@ endif;
 if ( ! function_exists( 'my_music_band_is_ect_testimonial_active' ) ) :
     /**
     *
-    * @since My Music Band 0.1
+    * @since My Music Band 1.0
     */
     function my_music_band_is_ect_testimonial_active( $control ) {
         return ( class_exists( 'Essential_Content_Jetpack_Testimonial' ) || class_exists( 'Essential_Content_Pro_Jetpack_Testimonial' ) );

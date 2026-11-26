@@ -220,7 +220,7 @@ if( ! function_exists( 'my_music_band_scroll_plugins_inactive' ) ) :
 	/**
 	* Return true if infinite scroll functionality exists
 	*
-	* @since My Music Band 0.1
+	* @since My Music Band 1.0
 
 	*/
 	function my_music_band_scroll_plugins_inactive( $control ) {

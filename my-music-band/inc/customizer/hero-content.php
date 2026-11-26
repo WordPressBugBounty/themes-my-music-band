@@ -48,7 +48,7 @@ if ( ! function_exists( 'my_music_band_is_hero_content_active' ) ) :
 	/**
 	* Return true if hero content is active
 	*
-	* @since My Music Band 0.1
+	* @since My Music Band 1.0
 
 	*/
 	function my_music_band_is_hero_content_active( $control ) {

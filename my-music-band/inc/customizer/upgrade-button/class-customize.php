@@ -75,7 +75,7 @@ final class My_Music_Band_Upgrade_Pro_Customize {
 				array(
 					'title'    => esc_html__( 'My Music Band Pro', 'my-music-band' ),
 					'pro_text' => esc_html__( 'Upgrade Now', 'my-music-band' ),
-					'pro_url'  => 'https://catchthemes.com/themes/my-music-band-pro',
+					'pro_url'  => 'https://catchthemes.com/themes/my-music-band-pro/',
 					'priority' => 1
 				)
 			)

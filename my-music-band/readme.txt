@@ -2,10 +2,10 @@
 Contributors: catchthemes
 Tags: one-column, two-columns, left-sidebar, right-sidebar, flexible-header, custom-background, custom-colors, custom-header, custom-menu, custom-logo, editor-style, featured-image-header, featured-images, footer-widgets, full-width-template, rtl-language-support, sticky-post, theme-options, threaded-comments, translation-ready, blog, holiday, portfolio
 Requires at least: 5.9
-Tested up to: 7.0
-Requires PHP: 5.6
-License: GNU General Public License v3 or later
-License URI: http://www.gnu.org/licenses/gpl-3.0.html
+Tested up to: 7.1
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 My Music Band is simple and clean WordPress Theme which has been specially designed, prioritizing the musicians and music bands to promote their music.
 
@@ -42,6 +42,16 @@ You can check our Theme Demo at https://catchthemes.com/demo/my-music-band/
 For more FAQs, visit https://catchthemes.com/frequently-asked-questions/
 
 == Changelog ==
+
+= 3.1 (Released: November 26, 2026) =
+* Bug Fixed: Site no longer breaks on hosts where WordPress cannot write files directly
+* Bug Fixed: Theme Instructions and Change Log links in the Customizer pointed to pages that no longer exist
+* Removed: Google+ link from the Customizer, and its social menu icon, as the service no longer exists
+* Updated: Pinterest link in the Customizer now uses a secure address
+* Updated: Minimum PHP version is now 7.4
+* Updated: License now reads GPL v2 or later in both the stylesheet and the readme
+* Updated: Refreshed the translation template
+* Updated: WordPress 7.1 ready
 
 = 3.0 (Released: May 25, 2026) =
 * Bug Fixed: Testimonial Custom Post Type Archive Title and Content issue with Jetpack

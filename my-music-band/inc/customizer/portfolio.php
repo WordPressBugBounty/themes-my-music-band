@@ -130,7 +130,7 @@ if ( ! function_exists( 'my_music_band_is_portfolio_active' ) ) :
 	/**
 	* Return true if portfolio is active
 	*
-	* @since My Music Band 0.1
+	* @since My Music Band 1.0
 	*/
 	function my_music_band_is_portfolio_active( $control ) {
 		$enable = $control->manager->get_setting( 'my_music_band_portfolio_option' )->value();
@@ -143,7 +143,7 @@ endif;
 if ( ! function_exists( 'my_music_band_is_ect_portfolio_inactive' ) ) :
     /**
     *
-    * @since Adonis 0.1
+    * @since My Music Band 1.0
     */
     function my_music_band_is_ect_portfolio_inactive( $control ) {
         return ! ( class_exists( 'Essential_Content_Jetpack_Portfolio' ) || class_exists( 'Essential_Content_Pro_Jetpack_Portfolio' ) );
@@ -153,7 +153,7 @@ endif;
 if ( ! function_exists( 'my_music_band_is_ect_portfolio_active' ) ) :
     /**
     *
-    * @since Adonis 0.1
+    * @since My Music Band 1.0
     */
     function my_music_band_is_ect_portfolio_active( $control ) {
         return ( class_exists( 'Essential_Content_Jetpack_Portfolio' ) || class_exists( 'Essential_Content_Pro_Jetpack_Portfolio' ) );

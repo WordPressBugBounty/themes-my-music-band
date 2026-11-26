@@ -2,7 +2,7 @@
 /**
  * Primary Menu Template
  *
- * @package My Music Band Pro
+ * @package My Music Band
  */
 
 ?>

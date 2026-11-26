@@ -95,7 +95,7 @@ function my_music_band_sanitize_image( $image, $setting ) {
  * @param  $input entered value
  * @return sanitized output
  *
- * @since My Music Band 0.1
+ * @since My Music Band 1.0
 
  */
 function my_music_band_sanitize_category_list( $input ) {

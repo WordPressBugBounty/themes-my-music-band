@@ -69,7 +69,7 @@ if ( ! function_exists( 'my_music_band_featured_image' ) ) :
 	 * To override this in a child theme
 	 * simply create your own my_music_band_featured_image(), and that function will be used instead.
 	 *
-	 * @since My Music Band 0.1
+	 * @since My Music Band 1.0
 	 */
 	function my_music_band_featured_image() {
 		if ( is_header_video_active() && has_header_video() ) {  
@@ -119,7 +119,7 @@ if ( ! function_exists( 'my_music_band_featured_page_post_image' ) ) :
 	 * To override this in a child theme
 	 * simply create your own my_music_band_featured_imaage_pagepost(), and that function will be used instead.
 	 *
-	 * @since My Music Band 0.1
+	 * @since My Music Band 1.0
 	 */
 	function my_music_band_featured_page_post_image() {
 		$thumbnail = 'my-music-band-slider';
@@ -140,7 +140,7 @@ if ( ! function_exists( 'my_music_band_featured_overall_image' ) ) :
 	 * To override this in a child theme
 	 * simply create your own my_music_band_featured_pagepost_image(), and that function will be used instead.
 	 *
-	 * @since My Music Band 0.1
+	 * @since My Music Band 1.0
 	 */
 	function my_music_band_featured_overall_image() {
 		global $post;
@@ -201,7 +201,7 @@ if ( ! function_exists( 'my_music_band_header_media_text' ) ):
 	/**
 	 * Display Header Media Text
 	 *
-	 * @since My Music Band 0.1
+	 * @since My Music Band 1.0
 	 */
 	function my_music_band_header_media_text() {
 		if ( ! my_music_band_has_header_media_text() ) {
@@ -243,7 +243,7 @@ if ( ! function_exists( 'my_music_band_header_media_text' ) ):
 
 					<?php if ( $header_media_url_text ) : ?>
 						<span class="more-link">
-							<a href="<?php echo esc_url( $header_media_url ); ?>" target="<?php echo get_theme_mod( 'my_music_band_header_url_target' ) ? '_blank' : '_self'; ?>" class="readmore"><?php echo esc_html( $header_media_url_text ); ?><span class="screen-reader-text"><?php echo wp_kses_post( $header_media_title ); ?></span></a>
+							<a href="<?php echo esc_url( $header_media_url ); ?>" target="<?php echo esc_attr( get_theme_mod( 'my_music_band_header_url_target' ) ? '_blank' : '_self' ); ?>" class="readmore"><?php echo esc_html( $header_media_url_text ); ?><span class="screen-reader-text"><?php echo wp_kses_post( $header_media_title ); ?></span></a>
 						</span>
 					<?php endif; ?>
 				<?php endif; ?>
@@ -256,7 +256,7 @@ if ( ! function_exists( 'my_music_band_has_header_media_text' ) ):
 	/**
 	 * Return Header Media Text fro front page
 	 *
-	 * @since My Music Bandl Trainer 0.1
+	 * @since My Music Band 1.0
 	 */
 	function my_music_band_has_header_media_text() {
 		$header_image = my_music_band_featured_overall_image();

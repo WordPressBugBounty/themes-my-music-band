@@ -8,7 +8,7 @@
 /**
  * Sets up the WordPress core custom header and custom background features.
  *
- * @since My Music Band 0.1
+ * @since My Music Band 1.0
 
  *
  * @see my_music_band_header_style()
@@ -21,7 +21,7 @@ function my_music_band_custom_header_and_background() {
 	/**
 	 * Filter the arguments used when adding 'custom-background' support in My Music Band.
 	 *
-	 * @since My Music Band 0.1
+	 * @since My Music Band 1.0
 
 	 *
 	 * @param array $args {
@@ -37,7 +37,7 @@ function my_music_band_custom_header_and_background() {
 	/**
 	 * Filter the arguments used when adding 'custom-header' support in My Music Band.
 	 *
-	 * @since My Music Band 0.1
+	 * @since My Music Band 1.0
 
 	 *
 	 * @param array $args {

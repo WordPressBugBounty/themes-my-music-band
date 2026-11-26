@@ -71,7 +71,7 @@ if ( ! function_exists( 'my_music_band_is_playlist_active' ) ) :
 	/**
 	* Return true if playlist is active
 	*
-	* @since My Music Band 0.1
+	* @since My Music Band 1.0
 
 	*/
 	function my_music_band_is_playlist_active( $control ) {
@@ -94,7 +94,7 @@ if ( ! function_exists( 'my_music_band_is_page_playlist_active' ) ) :
 	/**
 	* Return true if page playlist is active
 	*
-	* @since My Music Band 0.1
+	* @since My Music Band 1.0
 
 	*/
 	function my_music_band_is_page_playlist_active( $control ) {
@@ -109,7 +109,7 @@ if ( ! function_exists( 'my_music_band_is_post_page_category_playlist_active' ) 
 	/**
 	* Return true if post/page/category playlist is active
 	*
-	* @since My Music Band 0.1
+	* @since My Music Band 1.0
 
 	*/
 	function my_music_band_is_post_page_category_playlist_active( $control ) {

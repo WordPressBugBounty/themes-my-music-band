@@ -9,7 +9,7 @@
 /**
  * Adds Social Icons widget.
  *
- * @since My Music Band 0.1
+ * @since My Music Band 1.0
 
  */
 class My_Music_Band_Social_Icons_Widget extends WP_Widget {

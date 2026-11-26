@@ -13,7 +13,7 @@
 /**
  * Class to Renders and save metabox options
  *
- * @since My Music Band 0.1
+ * @since My Music Band 1.0
  */
 if ( ! class_exists( 'My_Music_Band_Metabox' ) ):
 class My_Music_Band_Metabox {
@@ -24,7 +24,7 @@ class My_Music_Band_Metabox {
 	/**
 	* Constructor
 	*
-	* @since My Music Band 0.1
+	* @since My Music Band 1.0
 	*
 	* @access public
 	*
@@ -51,7 +51,7 @@ class My_Music_Band_Metabox {
 	/**
 	* Add Meta Box for multiple post types.
 	*
-	* @since My Music Band 0.1
+	* @since My Music Band 1.0
 	*
 	* @access public
 	*/
@@ -62,7 +62,7 @@ class My_Music_Band_Metabox {
 	/**
 	* Renders metabox
 	*
-	* @since My Music Band 0.1
+	* @since My Music Band 1.0
 	*
 	* @access public
 	*/
@@ -103,7 +103,7 @@ class My_Music_Band_Metabox {
 	 *
 	 * @action save_post
 	 *
-	 * @since My Music Band 0.1
+	 * @since My Music Band 1.0
 	 *
 	 * @access public
 	 */

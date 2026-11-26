@@ -138,7 +138,7 @@ if ( ! function_exists( 'my_music_band_entry_category_date' ) ) :
  *
  * Create your own my_music_band_entry_category_date() function to override in a child theme.
  *
- * @since My Music Band 0.1
+ * @since My Music Band 1.0
 
  */
 function my_music_band_entry_category_date() {
@@ -197,7 +197,7 @@ if ( ! function_exists( 'my_music_band_categorized_blog' ) ) :
 	 *
 	 * Create your own my_music_band_categorized_blog() function to override in a child theme.
 	 *
-	 * @since My Music Band 0.1
+	 * @since My Music Band 1.0
 
 	 *
 	 * @return bool True if there is more than one category, false otherwise.
@@ -234,7 +234,7 @@ endif;
  * @display footer_text
  * @action my_music_band_footer
  *
- * @since My Music Band 0.1
+ * @since My Music Band 1.0
  */
 if ( ! function_exists( 'my_music_band_footer_content' ) ):
 function my_music_band_footer_content() {

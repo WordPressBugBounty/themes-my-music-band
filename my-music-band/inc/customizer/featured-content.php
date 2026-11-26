@@ -115,7 +115,7 @@ if( ! function_exists( 'my_music_band_is_featured_content_active' ) ) :
 	/**
 	* Return true if featured content is active
 	*
-	* @since My Music Band 0.1
+	* @since My Music Band 1.0
 
 	*/
 	function my_music_band_is_featured_content_active( $control ) {
@@ -129,7 +129,7 @@ if ( ! function_exists( 'my_music_band_is_ect_featured_content_active' ) ) :
     /**
     * Return true if featured_content is active
     *
-    * @since Solid Construction 0.1
+    * @since My Music Band 1.0
     */
     function my_music_band_is_ect_featured_content_active( $control ) {
         return ( class_exists( 'Essential_Content_Featured_Content' ) || class_exists( 'Essential_Content_Pro_Featured_Content' ) );
@@ -140,7 +140,7 @@ if ( ! function_exists( 'my_music_band_is_ect_featured_content_inactive' ) ) :
     /**
     * Return true if featured_content is active
     *
-    * @since Solid Construction 0.1
+    * @since My Music Band 1.0
     */
     function my_music_band_is_ect_featured_content_inactive( $control ) {
         return ! ( class_exists( 'Essential_Content_Featured_Content' ) || class_exists( 'Essential_Content_Pro_Featured_Content' ) );

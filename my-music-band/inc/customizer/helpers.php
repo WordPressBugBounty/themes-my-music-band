@@ -91,7 +91,7 @@ add_action( 'customize_register', 'my_music_band_sort_sections_list', 99 );
 /**
  * Returns an array of visibility options for featured sections
  *
- * @since My Music Band 0.1
+ * @since My Music Band 1.0
 
  */
 if ( ! function_exists('my_music_band_section_visibility_options') ):
@@ -109,7 +109,7 @@ endif;
 /**
  * Returns an array of color schemes registered for catchresponsive.
  *
- * @since My Music Band 0.1
+ * @since My Music Band 1.0
 
  */
 if ( ! function_exists('my_music_band_get_pagination_types') ):

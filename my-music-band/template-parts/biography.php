@@ -12,7 +12,7 @@
 		/**
 		 * Filter the My Music Band author bio avatar size.
 		 *
-		 * @since My Music Band 0.1
+		 * @since My Music Band 1.0
 
 		 *
 		 * @param int $size The avatar height and width size in pixels.

@@ -10,7 +10,7 @@
 /**
  * Adds custom classes to the array of body classes.
  *
- * @since My Music Band 0.1
+ * @since My Music Band 1.0
 
  *
  * @param array $classes Classes for the body element.
@@ -106,7 +106,7 @@ if ( ! function_exists( 'my_music_band_comments' ) ) :
 	 * Enable/Disable Comments
 	 *
 	 * @uses comment_form_default_fields filter
-	 * @since My Music Band 0.1
+	 * @since My Music Band 1.0
 
 	 */
 	function my_music_band_comments( $open, $post_id ) {
@@ -128,7 +128,7 @@ if ( ! function_exists( 'my_music_band_comment_form_fields' ) ) :
 	 * Modify Comment Form Fields
 	 *
 	 * @uses comment_form_default_fields filter
-	 * @since My Music Band 0.1
+	 * @since My Music Band 1.0
 
 	 */
 	function my_music_band_comment_form_fields( $fields ) {
@@ -232,7 +232,7 @@ if ( ! function_exists( 'my_music_band_content_nav' ) ) :
 	/**
 	 * Display navigation/pagination when applicable
 	 *
-	 * @since My Music Band 0.1
+	 * @since My Music Band 1.0
 
 	 */
 	function my_music_band_content_nav() {
@@ -284,7 +284,7 @@ function my_music_band_check_section( $value ) {
  * @param [string/array] $attr Query string or array of attributes.
  * @return [string] image html
  *
- * @since My Music Band 0.1
+ * @since My Music Band 1.0
 
  */
 
@@ -376,7 +376,7 @@ if ( ! function_exists( 'my_music_band_truncate_phrase' ) ) :
 	 *
 	 * If the first `$max_characters` of the string does not contain a space character, an empty string will be returned.
 	 *
-	 * @since My Music Band 0.1
+	 * @since My Music Band 1.0
 
 	 *
 	 * @param string $text            A string to be shortened.
@@ -406,7 +406,7 @@ if ( ! function_exists( 'my_music_band_get_the_content_limit' ) ) :
 	 *
 	 * Strips out tags and shortcodes, limits the output to `$max_char` characters, and appends an ellipsis and more link to the end.
 	 *
-	 * @since My Music Band 0.1
+	 * @since My Music Band 1.0
 
 	 *
 	 * @param integer $max_characters The maximum number of characters to return.
@@ -449,7 +449,7 @@ if ( ! function_exists( 'my_music_band_content_image' ) ) :
 	 * To override this in a child theme
 	 * simply fabulous-fluid your own my_music_band_content_image(), and that function will be used instead.
 	 *
-	 * @since My Music Band 0.1
+	 * @since My Music Band 1.0
 
 	 */
 	function my_music_band_content_image() {

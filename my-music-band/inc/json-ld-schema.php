@@ -6,7 +6,7 @@
  *
  * Adopted from Dimox
  *
- * @since My_Music_Band
+ * @since My Music Band 2.2.3
  */
 if( !class_exists('My_Music_Band_Json_Ld_Schema')){
 class My_Music_Band_Json_Ld_Schema {

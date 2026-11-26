@@ -343,8 +343,7 @@ function my_music_band_widgets_init() {
 	register_sidebar( array(
 		'name'          => esc_html__( 'Instagram', 'my-music-band' ),
 		'id'            => 'sidebar-instagram',
-		'description'   => esc_html__( 'Appears above footer. This sidebar is only for Instagram Feed Gallery
-', 'my-music-band' ),
+		'description'   => esc_html__( 'Appears above footer. This sidebar is only for Instagram Feed Gallery', 'my-music-band' ),
 		'before_widget' => '<section id="%1$s" class="widget %2$s">',
 		'after_widget'  => '</section>',
 		'before_title'  => '<h2 class="widget-title">',
@@ -361,7 +360,7 @@ if ( ! function_exists( 'my_music_band_fonts_url' ) ) :
 	 *
 	 * Create your own my_music_band_fonts_url() function to override in a child theme.
 	 *
-	 * @since My Music Band 0.1
+	 * @since My Music Band 1.0
 	 *
 	 * @return string Google fonts URL for the theme.
 	 */
@@ -412,7 +411,7 @@ endif;
  *
  * Adds a `js` class to the root `<html>` element when JavaScript is detected.
  *
- * @since My Music Band 0.1
+ * @since My Music Band 1.0
 
  */
 function my_music_band_javascript_detection() {
@@ -506,7 +505,7 @@ if ( ! function_exists( 'my_music_band_excerpt_length' ) ) :
 	 * function tied to the excerpt_length filter hook.
 	 * @uses filter excerpt_length
 	 *
-	 * @since My Music Band 0.1
+	 * @since My Music Band 1.0
 
 	 */
 	function my_music_band_excerpt_length( $length ) {
@@ -552,7 +551,7 @@ if ( ! function_exists( 'my_music_band_custom_excerpt' ) ) :
 	 *
 	 * function tied to the get_the_excerpt filter hook.
 	 *
-	 * @since My Music Band 0.1
+	 * @since My Music Band 1.0
 
 	 */
 	function my_music_band_custom_excerpt( $output ) {
@@ -581,7 +580,7 @@ if ( ! function_exists( 'my_music_band_more_link' ) ) :
 	 *
 	 * function tied to the the_content_more_link filter hook.
 	 *
-	 * @since My Music Band 0.1
+	 * @since My Music Band 1.0
 
 	 */
 	function my_music_band_more_link( $more_link, $more_link_text ) {

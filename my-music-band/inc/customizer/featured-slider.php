@@ -82,7 +82,7 @@ add_action( 'customize_register', 'my_music_band_slider_options' );
 /**
  * Returns an array of feature slider transition effects
  *
- * @since My Music Band 0.1
+ * @since My Music Band 1.0
 
  */
 if(!function_exists('my_music_band_slider_transition_effects')):
@@ -106,7 +106,7 @@ endif;
 /**
  * Returns an array of featured content show registered
  *
- * @since My Music Band 0.1
+ * @since My Music Band 1.0
 
  */
 if(!function_exists('my_music_band_content_show')):
@@ -124,7 +124,7 @@ endif;
 /**
  * Returns an array of featured content show registered
  *
- * @since My Music Band 0.1
+ * @since My Music Band 1.0
 
  */
 if(!function_exists( 'my_music_band_meta_show' )):
@@ -143,7 +143,7 @@ if( ! function_exists( 'my_music_band_is_slider_active' ) ) :
 	/**
 	* Return true if slider is active
 	*
-	* @since My Music Band 0.1
+	* @since My Music Band 1.0
 
 	*/
 	function my_music_band_is_slider_active( $control ) {

@@ -16,10 +16,10 @@ function my_music_band_custom_controls( $wp_customize ) {
 		public $type = 'important-links';
 
 		public function render_content() {
-			// Add Theme instruction, Support Forum, Changelog, Donate link, Review, Facebook, Twitter, Google+, Pinterest links.
+			// Add Theme instruction, Support Forum, Changelog, Donate link, Review, Facebook, Twitter, Pinterest links.
 			$important_links = array(
 				'theme_instructions' => array(
-					'link'  => esc_url( 'https://catchthemes.com/theme-instructions/my-music-band/' ),
+					'link'  => esc_url( 'https://catchthemes.com/themes/my-music-band/#theme-instructions' ),
 					'text'  => esc_html__( 'Theme Instructions', 'my-music-band' ),
 					),
 				'support' => array(
@@ -27,7 +27,7 @@ function my_music_band_custom_controls( $wp_customize ) {
 					'text'  => esc_html__( 'Support', 'my-music-band' ),
 					),
 				'changelog' => array(
-					'link'  => esc_url( 'https://catchthemes.com/changelogs/my-music-band-theme/' ),
+					'link'  => esc_url( 'https://catchthemes.com/themes/my-music-band/#changelog' ),
 					'text'  => esc_html__( 'Changelog', 'my-music-band' ),
 					),
 				'facebook' => array(
@@ -38,12 +38,8 @@ function my_music_band_custom_controls( $wp_customize ) {
 					'link'  => esc_url( 'https://twitter.com/catchthemes/' ),
 					'text'  => esc_html__( 'Twitter', 'my-music-band' ),
 					),
-				'gplus' => array(
-					'link'  => esc_url( 'https://plus.google.com/+Catchthemes/' ),
-					'text'  => esc_html__( 'Google+', 'my-music-band' ),
-					),
 				'pinterest' => array(
-					'link'  => esc_url( 'http://www.pinterest.com/catchthemes/' ),
+					'link'  => esc_url( 'https://www.pinterest.com/catchthemes/' ),
 					'text'  => esc_html__( 'Pinterest', 'my-music-band' ),
 					),
 			);
